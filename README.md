@@ -9,9 +9,9 @@ An AI-powered B2B sales tool that qualifies leads instantly using **real-time we
 ## 📸 Screenshots
 
 ![Dashboard](Dashboard.png)
-![Lead Card](Lead_card.png)
-![Outreach Message](Outreach_message.png)
-![Email Generator](Email_generator.png)
+![Lead card](Lead_card.png)
+![Outreach message](Outreach_message.png)
+![Email generator](Email_generator.png)
 
 
 ---
