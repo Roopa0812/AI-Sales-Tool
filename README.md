@@ -102,7 +102,7 @@ AI-Sales-Tool/
 
 ## 🎓 About
 
-Built by **M. Roopa Sri** — B.Tech Computing & Data Science, Sai University Chennai.
+Built by **Roopa Sri** — B.Tech Computing & Data Science, Sai University Chennai.
 
 This project was built to understand GTM (Go-To-Market) engineering and demonstrate how AI can automate real sales workflows.
 
